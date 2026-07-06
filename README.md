@@ -2,31 +2,25 @@
 
 I build practical AI systems that can be explained to operators, shipped by teams, and trusted with real tools.
 
-I bridge the technical and non-technical sides of AI work: product strategy, model testing, research workflows, internal automation, community, and hands-on engineering. My current lane is agent tooling, MCP security, OpenClaw/Pokee skills, procedural memory, and SEA-focused automation products.
+My lane sits between product, operations, community, and implementation: I map messy workflows, turn them into usable agent systems, and help teams adopt them without pretending the demo is the product.
+
+Currently focused on agent tooling, MCP security, procedural memory, workflow automation, and SEA-focused AI products. Former Pokee AI contractor, where my public-safe scope was community operations, product education, onboarding support, workflow documentation, public demos, and adoption materials around agent workflows.
 
 ## Current Direction
 
-- **Pokee/OpenClaw skills:** building practical agent skills and integrations that connect deep research, product workflows, and real users.
-- **Model testing and research ops:** working across model behavior, researcher workflows, internal processes, and usable agent experiences.
+- **Agent systems in production:** building tools, workflows, and handoff patterns that survive week two, not just launch day.
 - **MCP security and reliability:** making agent tool calls observable, rate-limited, auditable, and safer by default.
-- **Agent memory:** exploring Hermes-style procedural memory so agents can reuse workflows instead of relearning them every session.
+- **Agent memory:** exploring procedural memory so agents can reuse workflows instead of relearning them every session.
+- **AI product and adoption:** translating technical agent capabilities into onboarding, templates, docs, and user-facing product narratives.
 - **SEA automation products:** turning local operational pain into small, shippable software and service offers.
 
 ## Featured Work
 
-### [pokee-deep-research-skill](https://github.com/Niraven/pokee-deep-research-skill)
+### [myelin](https://github.com/Niraven/myelin)
 
-OpenClaw skill for Pokee AI's Deep Research API.
+Procedural memory for AI agents.
 
-At Pokee AI, I work across product, model testing, research workflows, internal workflows, and agent integrations. This skill is one public artifact from that lane: making Pokee's deep research agent usable inside OpenClaw workflows for strategy, market research, and due diligence.
-
-The broader work is about bridging researchers, technical builders, and non-technical users: testing model behavior, improving internal processes, translating research capabilities into usable agent experiences, and building tools that help people actually use advanced agents.
-
-Links:
-
-- [Pokee AI](https://pokee.ai)
-- [PokeeResearchOSS](https://github.com/Pokee-AI/PokeeResearchOSS)
-- [OpenClaw](https://github.com/openclaw/openclaw)
+Myelin observes repeated agent workflows, clusters action sequences, promotes reusable procedures, and exposes learned behavior through MCP. It is built for agents that should get better at the work they actually do.
 
 ### [mcp-gateway](https://github.com/Niraven/mcp-gateway)
 
@@ -40,23 +34,17 @@ Local-first firewall and black-box recorder for MCP-connected agents.
 
 This is the core thesis I am building around: production agents need infrastructure around tool access, not only better prompts.
 
-### [myelin](https://github.com/Niraven/myelin)
-
-Procedural memory for AI agents.
-
-Myelin observes repeated agent workflows, clusters action sequences, promotes reusable procedures, and exposes learned behavior through MCP. It is built for agents that should get better at the work they actually do.
-
 ### [philgeps-scraper](https://github.com/Niraven/philgeps-scraper)
 
 Philippines-focused BidOps monitor for public procurement opportunities.
 
-It started as a scraper and evolved into a commercial product angle: help suppliers decide which government bids are worth pursuing, reviewing, or skipping before wasting time on weak-fit opportunities.
+It started as a scraper and evolved into a product angle: help suppliers decide which government bids are worth pursuing, reviewing, or skipping before wasting time on weak-fit opportunities.
 
-### [adpulse-ph](https://github.com/Niraven/adpulse-ph)
+### [mcp-launch-lens](https://github.com/Niraven/mcp-launch-lens)
 
-Philippines-focused Meta ads manager prototype.
+Readiness scorecards for MCP apps and partner launches.
 
-AdPulse PH explores a local-market SaaS angle for advertisers, media buyers, and agencies managing Facebook ad accounts, pages, exports, and dashboard workflows.
+This project reflects how I think about launches: not only "does it work?" but whether the product, docs, positioning, integration path, and user-facing proof are ready enough for real adoption.
 
 ### [sigil-memory](https://github.com/Niraven/sigil-memory)
 
@@ -68,7 +56,7 @@ Sigil explored local-first agent memory, SQLite-backed knowledge graphs, persona
 
 I am not only interested in technical demos. I care about adoption, positioning, and the path from prototype to operational value.
 
-- Product/GTM and AI workflow work with Pokee AI.
+- Former Pokee AI contractor across community operations, product education, onboarding support, public workflow demos, documentation, and adoption materials.
 - AI strategy and operations work across portfolio workflows, automation standards, and internal AI rollout.
 - Salesforce AgentForce and workflow automation experience across CRM, support, SOPs, dashboards, and low-code systems.
 - Community, onboarding, and launch work that turns AI capabilities into something users can understand and adopt.

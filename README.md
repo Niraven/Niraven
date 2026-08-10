@@ -56,7 +56,7 @@ Sigil explored local-first agent memory, SQLite-backed knowledge graphs, persona
 
 I am not only interested in technical demos. I care about adoption, positioning, and the path from prototype to operational value.
 
-- Former Pokee AI contractor across community operations, product education, onboarding support, public workflow demos, documentation, and adoption materials.
+- Former Pokee AI consultant across community operations, product strategy, onboarding support, public  AI workflows, Internal Automations, and adoption materials.
 - AI strategy and operations work across portfolio workflows, automation standards, and internal AI rollout.
 - Salesforce AgentForce and workflow automation experience across CRM, support, SOPs, dashboards, and low-code systems.
 - Community, onboarding, and launch work that turns AI capabilities into something users can understand and adopt.

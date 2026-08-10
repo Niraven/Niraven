@@ -4,7 +4,7 @@ I build practical AI systems that can be explained to operators, shipped by team
 
 My lane sits between product, operations, community, and implementation: I map messy workflows, turn them into usable agent systems, and help teams adopt them without pretending the demo is the product.
 
-Currently focused on agent tooling, MCP security, procedural memory, workflow automation, and SEA-focused AI products. Former Pokee AI contractor, where my public-safe scope was community operations, product education, onboarding support, workflow documentation, public demos, and adoption materials around agent workflows.
+Currently focused on agent tooling, MCP security, procedural memory, workflow automation, and SEA-focused AI products. Former Pokee AI consultant, where my public-safe scope was community operations, product strategy, onboarding support, AI workflows, Internal Automations, and adoption materials around agent workflows.
 
 ## Current Direction
 

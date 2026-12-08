@@ -6,14 +6,20 @@ Former Founding Growth Engineer at Fiber AI (YC S23) · Former Pokee AI consulta
 
 [Portfolio](https://ninoamor.com/) · [Fiber AI case study](https://ninoamor.com/projects/fiber-ai) · [LinkedIn](https://www.linkedin.com/in/niam-amor/)
 
-I build AI products end to end and help teams get them into day-to-day use. My work spans customer-facing products, the infrastructure that runs agents, and the workflows that help operators catch problems and decide what happens next.
+I’m an AI engineer and former founding growth engineer. I like building the system and figuring out how people will actually use it. That can mean writing the agent runtime, getting an enterprise workflow running, or testing how to explain a technical product to its buyers.
 
 ## What I’ve built
 
-- **AI products for medical education.** I build and maintain products for medical students, residents, and physicians. I own the Next.js interface, backend APIs, model orchestration, evaluation, and release. At Pokee AI, I built enterprise agent integrations and helped customers get their workflows running through hands-on onboarding and troubleshooting.
-- **Multi-agent infrastructure.** I built a three-node local/cloud runtime with isolated workers, reusable procedures, and human approval for sensitive actions. In a bulk-triage benchmark, a warm HTTP/2 MCP layer took latency from **505 ms to 190 ms**. I’ve also built a local 7B model post-training and evaluation pipeline, from fine-tuning through held-out evaluation and GGUF export.
-- **Founding growth engineering at Fiber AI.** I worked with the CTO on which buyer problems to lead with, tested landing pages and lead-gen funnels, and built tools that turned live API data into research, charts, and campaign drafts the team could check against the source. I also built the Sanity content model and editorial review workflow for technical articles and product comparisons.
+- **Multi-agent infrastructure.** I built a three-node local/cloud runtime with isolated workers, reusable procedures, and hybrid retrieval. A typed action broker backed by PostgreSQL and pgvector checks state revisions and holds sensitive actions for human approval. In a bulk-triage benchmark, a warm HTTP/2 MCP layer cut latency from **505 ms to 190 ms**. Separately, I built a local 7B post-training and evaluation pipeline, from fine-tuning through held-out evaluation and GGUF export.
+- **Founding growth engineering at Fiber AI (YC S23).** I worked with the CTO on which buyer problems to lead with, built and tested landing pages and lead-gen funnels, and turned live API data into research, charts, and campaign drafts the team could verify at the source. I also built the Sanity content model and editorial review workflow for technical articles and comparisons. [Read the case study](https://ninoamor.com/projects/fiber-ai).
+- **AI product engineering and enterprise rollout.** I build and maintain AI products for medical students, residents, and physicians. I own the Next.js interface, backend APIs, model orchestration, evaluation, and release. At Pokee AI, I built enterprise agent integrations and helped customers get their workflows running through hands-on onboarding and troubleshooting.
 - **Supply chain, distribution, and logistics.** I advise operating teams and build systems for their work. I’ve connected fleet and asset records across tools, flagged discrepancies, and routed dispatch and operational issues to the people who can resolve them. I also advise valuation and accounting teams on billing, work in progress, and senior review.
+
+## Designing for 1,000-agent swarms
+
+The next scaling question is how to keep hundreds of workers productive without drowning them in shared context or leaving them waiting on the same tools. [Hugging Face’s PyBot field report](https://huggingfaceswarms-scaling-swarms.hf.space/) is a useful reference: they reached **1,000 agents** with Legion and Msgboard, and found that tool waits and coordination could matter more than inference capacity.
+
+I’d test the same separation on my runtime: queued work and a shared coordination layer, persistent isolated workspaces on cloud VMs such as [boat.dev](https://boat.dev/), and an independent check on results before they’re accepted. I’d measure queue time, tool wait, recovery after worker loss, and cost per accepted result. The goal is more useful work, not just more agents running.
 
 ## Public repos to start with
 

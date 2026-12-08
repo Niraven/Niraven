@@ -1,84 +1,27 @@
-# Nino "Niraven" Amor
+# Nino Amor
 
-I build practical AI systems that can be explained to operators, shipped by teams, and trusted with real tools.
+**Enterprise AI engineer · Former founding growth engineer · Supply chain, distribution & logistics**
 
-My lane sits between product, operations, community, and implementation: I map messy workflows, turn them into usable agent systems, and help teams adopt them without pretending the demo is the product.
+[Portfolio and talks](https://ninoamor.com/) · [Fiber AI case study](https://ninoamor.com/projects/fiber-ai) · [LinkedIn](https://www.linkedin.com/in/niam-amor/)
 
-Currently focused on agent tooling, MCP security, procedural memory, workflow automation, and SEA-focused AI products. Former Pokee AI consultant, where my public-safe scope was community operations, product strategy, onboarding support, AI workflows, Internal Automations, and adoption materials around agent workflows.
+I build AI products and the systems that keep them useful after launch. A lot of my work starts with the same question: where does the work get stuck, and what can I build so the next person can move it forward?
 
-## Current Direction
+## Selected public work
 
-- **Agent systems in production:** building tools, workflows, and handoff patterns that survive week two, not just launch day.
-- **MCP security and reliability:** making agent tool calls observable, rate-limited, auditable, and safer by default.
-- **Agent memory:** exploring procedural memory so agents can reuse workflows instead of relearning them every session.
-- **AI product and adoption:** translating technical agent capabilities into onboarding, templates, docs, and user-facing product narratives.
-- **SEA automation products:** turning local operational pain into small, shippable software and service offers.
+| Project | What it does |
+| --- | --- |
+| [Myelin](https://github.com/Niraven/myelin) | Lets agents turn repeated runs into reusable procedures, so they don’t have to figure out the same workflow every session. |
+| [MCP Gateway](https://github.com/Niraven/mcp-gateway) | A local gateway for MCP tool calls, with approval checks, rate limits, and audit logs. |
+| [Growth Documentary](https://github.com/Niraven/growth-documentary) | Builds a timeline of changes to a public page from Internet Archive captures. Each change links to the snapshot that backs it up. |
+| [PhilGEPS Scraper](https://github.com/Niraven/philgeps-scraper) | Tracks public procurement opportunities in the Philippines so suppliers can review which bids are worth pursuing. |
+| [MCP Launch Lens](https://github.com/Niraven/mcp-launch-lens) | Scorecards for checking whether an MCP app and its docs are ready for a partner launch. |
+| [Fox Ferry](https://github.com/Niraven/fox-ferry) | A macOS menu bar app for opening a Linux desktop, transferring files, and getting back to a project. |
 
-## Featured Work
+## Work outside this GitHub
 
-### [myelin](https://github.com/Niraven/myelin)
+- **AI product engineering:** I build and maintain AI products for medical students, residents, and physicians. I own the interface, backend, model evaluation, and release. At Pokee AI, I built enterprise agent integrations and helped customers get their workflows running.
+- **Founding growth engineering:** At Fiber AI (YC S23), I worked with the CTO on buyer positioning, tested landing pages and lead-gen funnels, and built tooling that turned live API data into research, charts, and draft campaigns the team could check against the source.
+- **Supply chain, distribution, and logistics:** I advise teams and build systems for their operations. I’ve connected fleet and asset records across tools, surfaced discrepancies, and routed dispatch and operational issues to the people who can resolve them.
 
-Procedural memory for AI agents.
+I’m based in Makati, Philippines. I led sessions with SpaceX Super Intelligence (SpaceXSI) in Ho Chi Minh City and Phnom Penh, spoke at OpenClaw Manila at AWS Manila, and was named a PH100 2026 honoree.
 
-Myelin observes repeated agent workflows, clusters action sequences, promotes reusable procedures, and exposes learned behavior through MCP. It is built for agents that should get better at the work they actually do.
-
-### [mcp-gateway](https://github.com/Niraven/mcp-gateway)
-
-Local-first firewall and black-box recorder for MCP-connected agents.
-
-- Blocks poisoned MCP tool descriptions before agents can see them
-- Detects descriptor drift after a trusted baseline
-- Rate-limits runaway tool calls
-- Holds risky actions for approval
-- Produces redacted audit logs and share-safe run reports
-
-This is the core thesis I am building around: production agents need infrastructure around tool access, not only better prompts.
-
-### [philgeps-scraper](https://github.com/Niraven/philgeps-scraper)
-
-Philippines-focused BidOps monitor for public procurement opportunities.
-
-It started as a scraper and evolved into a product angle: help suppliers decide which government bids are worth pursuing, reviewing, or skipping before wasting time on weak-fit opportunities.
-
-### [mcp-launch-lens](https://github.com/Niraven/mcp-launch-lens)
-
-Readiness scorecards for MCP apps and partner launches.
-
-This project reflects how I think about launches: not only "does it work?" but whether the product, docs, positioning, integration path, and user-facing proof are ready enough for real adoption.
-
-### [sigil-memory](https://github.com/Niraven/sigil-memory)
-
-Predecessor to Myelin.
-
-Sigil explored local-first agent memory, SQLite-backed knowledge graphs, personas, orchestration, and multi-agent coordination. Myelin is the sharper successor focused on procedural memory.
-
-## Product And Operator Work
-
-I am not only interested in technical demos. I care about adoption, positioning, and the path from prototype to operational value.
-
-- Former Pokee AI consultant across community operations, product strategy, onboarding support, public  AI workflows, Internal Automations, and adoption materials.
-- AI strategy and operations work across portfolio workflows, automation standards, and internal AI rollout.
-- Salesforce AgentForce and workflow automation experience across CRM, support, SOPs, dashboards, and low-code systems.
-- Community, onboarding, and launch work that turns AI capabilities into something users can understand and adopt.
-
-## What I Am Good At
-
-**Technical:** Python, TypeScript, MCP, local-first tooling, SQLite, RAG, LLM workflows, agent orchestration, automation pipelines, security-minded tool design.
-
-**Product:** AI product strategy, roadmapping, user onboarding, workflow mapping, GTM experiments, community feedback loops, founder/SMB automation offers.
-
-**Operations:** turning ambiguous processes into tools, dashboards, SOPs, training materials, and repeatable execution systems.
-
-## How To Read This GitHub
-
-This account is a build trail. Some repos are polished products, some are research prototypes, and some are product experiments. The connective tissue is practical AI:
-
-- Can an agent use this safely?
-- Can a human operator understand it?
-- Can a team adopt it without magic?
-- Can it become public proof, a product, or a client offer?
-
-## Links
-
-- Portfolio: [niamportfolio.netlify.app](https://niamportfolio.netlify.app/)
-- LinkedIn: [linkedin.com/in/niam-amor](https://www.linkedin.com/in/niam-amor/)

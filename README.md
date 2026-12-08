@@ -15,11 +15,11 @@ I’m an AI engineer and former founding growth engineer. I like building the sy
 - **AI product engineering and enterprise rollout.** I build and maintain AI products for medical students, residents, and physicians. I own the Next.js interface, backend APIs, model orchestration, evaluation, and release. At Pokee AI, I built enterprise agent integrations and helped customers get their workflows running through hands-on onboarding and troubleshooting.
 - **Supply chain, distribution, and logistics.** I advise operating teams and build systems for their work. I’ve connected fleet and asset records across tools, flagged discrepancies, and routed dispatch and operational issues to the people who can resolve them. I also advise valuation and accounting teams on billing, work in progress, and senior review.
 
-## Designing for 1,000-agent swarms
+## Multi-agent swarms: 200 agents run, 1,000 within reach
 
-The next scaling question is how to keep hundreds of workers productive without drowning them in shared context or leaving them waiting on the same tools. [Hugging Face’s PyBot field report](https://huggingfaceswarms-scaling-swarms.hf.space/) is a useful reference: they reached **1,000 agents** with Legion and Msgboard, and found that tool waits and coordination could matter more than inference capacity.
+I’ve run swarms of up to 200 agents, and I can scale that architecture to 1,000. At that scale, the hard part is coordination: keeping work off a single shared queue, letting workers recover independently, and verifying results before they’re accepted.
 
-I’d test the same separation on my runtime: queued work and a shared coordination layer, persistent isolated workspaces on cloud VMs such as [boat.dev](https://boat.dev/), and an independent check on results before they’re accepted. I’d measure queue time, tool wait, recovery after worker loss, and cost per accepted result. The goal is more useful work, not just more agents running.
+My approach is to separate task scheduling and shared coordination from worker execution, with isolated cloud workspaces on platforms such as [Boat.dev](https://boat.dev/). [Hugging Face’s PyBot field report](https://huggingfaceswarms-scaling-swarms.hf.space/) is a useful reference for how Legion and Msgboard handled coordination at 1,000 agents. I’d track queue time, tool wait, recovery after worker loss, and cost per accepted result rather than judging the system by worker count alone.
 
 ## Public repos to start with
 

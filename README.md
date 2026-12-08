@@ -28,5 +28,5 @@ I build AI products end to end and help teams get them into day-to-day use. My w
 
 ## Speaking
 
-I led sessions with **SpaceX Super Intelligence (SpaceXSI)** in Ho Chi Minh City and Phnom Penh on running agent teams across companies. I also spoke at **OpenClaw Manila at AWS Manila** about putting agents to work across a business. I’m based in Makati, Philippines.
+I led sessions with **SpaceX Super Intelligence (SpaceXSI)** in Vietnam and Cambodia on running agent teams across companies. I also spoke at **OpenClaw Manila at AWS Manila** about putting agents to work across a business. I’m based in Makati, Philippines.
 
